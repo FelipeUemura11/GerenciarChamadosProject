@@ -6,10 +6,10 @@ export function Alterar() {
     const [chamados, setChamados] = useState<Chamado[]>([]);
 
     useEffect(() => {
-        carregarFuncionarios();
+        carregarChamados();
     }, []);
 
-    const carregarFuncionarios = async () => {
+    const carregarChamados = async () => {
         try {
             const response = await axios.get<Chamado[]>(`$/api/chamado/listar`);
             setChamados(response.data);
