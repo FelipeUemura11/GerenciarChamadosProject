@@ -1,0 +1,22 @@
+### RAIZ
+http://localhost:5000
+
+### Listar todos os chamados
+GET http://localhost:5000/api/chamado/listar
+
+### Cadastrar um novo chamado
+POST http://localhost:5000/api/chamado/cadastrar
+Content-Type: application/json
+
+{
+    "descricao": "Trocar memórias"
+}
+
+### Alteração de Status do Chamado
+PATCH http://localhost:5000/api/chamado/alterar/2
+
+### Listagem de Chamados Não Resolvidos
+GET http://localhost:5000/api/chamado/naoresolvidos
+
+### Listagem de Chamados Resolvidos
+GET http://localhost:5000/api/chamado/resolvidos
